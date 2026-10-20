@@ -1,8 +1,8 @@
-***Postgre SQL
+# Postgre SQL
 
 ---
 
-***Schema
+# Schema
 
 
 ---
