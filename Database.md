@@ -1,8 +1,0 @@
-# Postgre SQL
-
----
-
-# Schema
-
-
----
